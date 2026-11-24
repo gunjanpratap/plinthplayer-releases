@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="Assets/hero-banner.png"
+  <img src="Assets/Plinth_ Futuristic Bit-Perfect Music Player.png"
        alt="Plinth Music Player"
        width="100%">
 </p>
