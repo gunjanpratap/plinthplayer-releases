@@ -80,20 +80,13 @@
 
 **Experience bit-perfect music playback on Windows.**
 
-<kbd>Latest Stable Release: v0.13.2</kbd>
+<kbd>Latest Stable Release: v0.14.1</kbd>
 
 <p align="center">
   <a href="https://github.com/gunjanpratap/plinthplayer-releases/releases/latest">
     <img src="https://img.shields.io/badge/Download_for_Windows-Latest_Release-7655E8?style=for-the-badge&logo=windows&logoColor=white" alt="Download Plinth for Windows">
   </a>
 </p>
-
-### Latest Release — v0.13.2
-
-- Crash-safe ReplayGain tag writing.
-- Fixed Hindi and Indic script rendering.
-- Improved interface text and usability.
-- LICENSE file included in installer.
 
 **Installation**
 
