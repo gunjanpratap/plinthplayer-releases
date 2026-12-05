@@ -80,7 +80,7 @@
 
 **Experience bit-perfect music playback on Windows.**
 
-<kbd>Latest Stable Release: v0.14.1</kbd>
+<kbd>Latest Stable Release: v0.15.2</kbd>
 
 <p align="center">
   <a href="https://github.com/gunjanpratap/plinthplayer-releases/releases/latest">
