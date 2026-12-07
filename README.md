@@ -10,6 +10,19 @@
 
 ---
 
+## Upcoming features
+
+🚀 Coming Soon: Play While Downloading
+
+Your music, without the wait.
+Soon, Plinth will let you start playing music directly from Telegram channels while the audio file is still downloading.
+▶️ Start listening without waiting for the full download.
+⚡ Progressive playback as audio data arrives.
+📥 Downloads continue seamlessly in the background.
+🎵 Enjoy your music while Plinth handles the rest.
+
+Click. Play. Listen. No waiting.
+
 ## ✨ Features at a Glance
 
 - 🎧 **Bit-Perfect Playback** — WASAPI Exclusive, ASIO and WASAPI Shared output.
