@@ -93,7 +93,7 @@ Click. Play. Listen. No waiting.
 
 **Experience bit-perfect music playback on Windows.**
 
-<kbd>Latest Stable Release: v0.15.2</kbd>
+<kbd>Latest Stable Release: v0.16.3</kbd>
 
 <p align="center">
   <a href="https://github.com/gunjanpratap/plinthplayer-releases/releases/latest">
