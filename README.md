@@ -20,7 +20,7 @@
 - 🎵 **Gapless Playback** — Seamless transitions, including across sample-rate changes when the stream can remain open.
 - 🎛️ **ReplayGain** — Loudness analysis, tag writing and playback normalisation.
 - 🌐 **Online Music Information** — Artist biographies, album details, credits and artwork.
-- 📥 **Music Discovery** — Browse and download audio from Telegram and the Internet Archive.
+- 📥 **Music Discovery** — Browse and download audio from **Telegram** and the **Internet Archive**.
 - 🎨 **Premium Interface** — Dark and Light themes, immersive Now Playing and audio visualizers.
 - 🔒 **Privacy First** — No analytics, telemetry or background data collection.
 
